@@ -1,0 +1,6 @@
+CommID,Thông tin cần truyền thông,Người nhận,Kênh,Tần suất,Người phụ trách,Định dạng / Minh chứng
+C01,Báo cáo tiến độ Sprint & Burndown Chart,GVHD Nguyễn Mạnh Hùng & Nhóm 12,Jira / Email,Hàng tuần (Thứ 6),Đỗ Nguyễn Bảo Duy (PM),Link Jira Board & PDF tóm tắt
+C02,Cập nhật thay đổi phạm vi (Change Request),Sponsor / GVHD Nguyễn Mạnh Hùng,Họp trực tiếp / Email,Khi phát sinh CR,Đỗ Nguyễn Bảo Duy (PM),Biên bản CR & cập nhật WBS
+C03,Bàn giao thiết kế UI/UX & API contract,Nội bộ Nhóm 12 (FE/BE/QA),Figma / GitHub PR,Đầu mỗi Sprint,Nguyễn Đặng Lâm Trường,Link Figma Prototype & Swagger/README
+C04,Cảnh báo lỗi Critical / Race Condition Shipper,Đội phát triển & QA,Jira Bug Tracker / Zalo nhóm,Tức thì (< 2 giờ),QA / Người phát hiện lỗi,Jira Issue kèm log tái hiện
+C05,Mời kiểm thử UAT & ký biên bản nghiệm thu,Đại diện Customer/Merchant/Shipper,Email / Họp demo,Cuối Sprint 4 (trước bàn giao),Đỗ Nguyễn Bảo Duy (PM),Kịch bản UAT & Biên bản Sign-off
