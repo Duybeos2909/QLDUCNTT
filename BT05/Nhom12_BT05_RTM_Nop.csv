@@ -1,0 +1,6 @@
+ReqID,Yêu cầu / Chức năng,Vai trò,WBSCode,TestCaseID,Loại kiểm thử,Tiêu chí đạt,Trạng thái
+Y01,"Đăng ký, đăng nhập JWT & phân quyền RBAC 3 vai trò",Customer/Merchant/Shipper,1.3.5.1,TC01-TC03,Bảo mật / Chức năng,Mật khẩu băm bcryptjs; chặn truy cập chéo vai trò (HTTP 403),Đạt
+Y02,"Tìm quán GPS, duyệt thực đơn, lọc món & đồng bộ hết món",Customer,1.3.1.2,TC04-TC05,Chức năng / UI,Tìm quán đúng khoảng cách GPS; món hết bị ẩn/khóa đặt ngay,Đạt
+Y03,"Giỏ hàng, áp mã Voucher, tính phí ship km GPS & thanh toán COD/VietQR",Customer,1.3.2.4,TC06-TC09,Chức năng / Tích hợp,Tính tiền/phí ship chính xác; hiển thị mã QR đúng số tiền,Đạt
+Y04,"Tiếp nhận đơn mới, xác nhận chế biến & đẩy đơn tìm Shipper",Merchant,1.3.3.2,TC10-TC11,Chức năng / E2E,Trạng thái đơn đồng bộ thời gian thực sang Customer,Đạt
+Y05,"Nhận đơn chống trùng (Race Condition), giao hàng OTP & đối soát COD",Shipper,1.3.4.2,TC12-TC14,Đồng thời / Nghiệp vụ,Không để 2 Shipper nhận trùng 1 đơn; đối soát COD khớp 100%,Giả định/Cần UAT
